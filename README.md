@@ -8,7 +8,7 @@ Extracted from Truckbites.
 
 - Node 22.18 or later: the story file is TypeScript and Node strips the types itself.
 - For app screens and videos, a walkthrough-kit output folder (`flow.json`, `steps/*.jpg`, `<flow>.mp4`, `poster.jpg` per flow).
-- For `generate`, an image generator on the machine. The default is the codex-imagegen skill (`~/.agents/skills/codex-imagegen/scripts/codex-imagegen.py`).
+- For `generate`, an image generator on the machine. The default is the codex-imagegen skill (`~/.agents/skills/codex-imagegen/scripts/codex-imagegen.ts`).
 - For `check`, `@playwright/test` in the project with Chromium installed (`npx playwright install chromium`).
 
 ## Install

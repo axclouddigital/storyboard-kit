@@ -1,6 +1,6 @@
 {
   "name": "storyboard-kit",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Turns one story file into a phone-first static scroll page: image prompts for approval, generated pictures, real app screens from walkthrough-kit recordings, a build and a check.",
   "type": "module",

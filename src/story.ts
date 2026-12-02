@@ -198,7 +198,7 @@ export function defineStory(story: Story): Story {
   return story;
 }
 
-const DEFAULT_GENERATOR = join(homedir(), ".agents/skills/codex-imagegen/scripts/codex-imagegen.py");
+const DEFAULT_GENERATOR = join(homedir(), ".agents/skills/codex-imagegen/scripts/codex-imagegen.ts");
 
 const DEFAULT_PALETTE: Palette = {
   bg: "#111113",
